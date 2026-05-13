@@ -369,7 +369,7 @@
 <body>
 
 <div class="bg-image">
-  <img src="file:///d:/morinoashi/%E5%88%80%E5%89%91%E7%A5%9E%E5%9F%9F/%E8%B6%85%E7%BA%A7%E6%88%AA%E5%B1%8F_20180221_141059.png" alt="" onerror="this.parentElement.style.display='none'">
+  <img src="assets/bg.png" alt="" onerror="this.parentElement.style.display='none'">
 </div>
 <div class="bg-overlay"></div>
 
@@ -652,7 +652,7 @@
     }
   });
 
-  notifyAudio = new Audio(encodeURI('ゴンチチ - 君と住む街で.mp3'));
+  notifyAudio = new Audio('assets/music.mp3');
   notifyAudio.addEventListener('ended', () => {
     $musicWrap.classList.add('hidden');
     $songName.classList.add('hidden');
